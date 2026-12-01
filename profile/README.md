@@ -40,7 +40,8 @@
 
 - [Bitrix QuickStart — стартовый каркас для проектов на 1С-Битрикс](https://github.com/codematrix-studio/bitrix-quickstart)
 - [CodeMatrix INNFILL — автозаполнение реквизитов организаций через DaData](https://github.com/codematrix-studio/codematrix.innfill)
-- [CodeMatrix Integration Inspector — журналирование и диагностика интеграций](https://github.com/codematrix-studio/codematrix.integrationinspector)
+- [CodeMatrix ImportXML — глубоко переработанная версия решения для импорта данных в 1С-Битрикс](https://github.com/codematrix-studio/codematrix.importxml)
+- [CodeMatrix Integration Inspector — журналирование и диагностика интеграций (проект заморожен)](https://github.com/codematrix-studio/codematrix.integrationinspector)
 - [CodeMatrix B2B WP Solution](https://github.com/codematrix-studio/codematrix-b2b-wp-solution)
 - [CodeMatrix B2B for WooCommerce](https://github.com/codematrix-studio/codematrix-b2b-wp-woocommerce)
 - [WordPress QuickStart](https://github.com/codematrix-studio/wordpress-quickstart)
