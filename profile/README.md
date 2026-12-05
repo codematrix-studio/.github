@@ -38,14 +38,17 @@
 
 ## Проекты и разработки
 
-- [Bitrix QuickStart — стартовый каркас для проектов на 1С-Битрикс](https://github.com/codematrix-studio/bitrix-quickstart)
-- [CodeMatrix INNFILL — автозаполнение реквизитов организаций через DaData](https://github.com/codematrix-studio/codematrix.innfill)
-- [CodeMatrix ImportXML — глубоко переработанная версия решения для импорта данных в 1С-Битрикс](https://github.com/codematrix-studio/codematrix.importxml)
-- [CodeMatrix Popup — миграция существующего модуля всплывающих окон на D7](https://github.com/codematrix-studio/codematrix.popup)
-- [CodeMatrix Elemmass — глубокая переработка и миграция стороннего модуля на D7, поддержка PHP 8.5](https://github.com/codematrix-studio/codematrix.elemmass)
-- [CodeMatrix B2B WP Solution](https://github.com/codematrix-studio/codematrix-b2b-wp-solution)
-- [CodeMatrix B2B for WooCommerce](https://github.com/codematrix-studio/codematrix-b2b-wp-woocommerce)
-- [WordPress QuickStart](https://github.com/codematrix-studio/wordpress-quickstart)
+### 1С-Битрикс
+- [Bitrix QuickStart](https://github.com/codematrix-studio/bitrix-quickstart) — стартовый каркас и набор заготовок для подготовки frontend-вёрстки и последующей интеграции в шаблоны и проекты на 1С-Битрикс.
+- [CodeMatrix INNFILL](https://github.com/codematrix-studio/codematrix.innfill) — автозаполнение реквизитов организаций через DaData.
+- [CodeMatrix ImportXML](https://github.com/codematrix-studio/codematrix.importxml) — глубоко переработанная версия решения для импорта данных в 1С-Битрикс.
+- [CodeMatrix Popup](https://github.com/codematrix-studio/codematrix.popup) — миграция существующего модуля всплывающих окон на D7.
+- [CodeMatrix Elemmass](https://github.com/codematrix-studio/codematrix.elemmass) — глубокая переработка и миграция стороннего модуля на D7, поддержка PHP 8.5.
+
+### WordPress и WooCommerce
+- [CodeMatrix B2B WP Solution](https://github.com/codematrix-studio/codematrix-b2b-wp-solution) — проектирование тиражируемой основы для запуска российских B2B-сайтов на WordPress. Предусматриваются два варианта: корпоративный каталог производителя с заявками и запросами коммерческих предложений, а также оптовый интернет-магазин на WooCommerce. Репозиторий содержит проектную документацию; сама сборка находится на этапе проектирования.
+- [CodeMatrix B2B for WooCommerce](https://github.com/codematrix-studio/codematrix-b2b-wp-woocommerce) — разработка собственного B2B-плагина для WooCommerce, ориентированного на российские компании: производителей, оптовых поставщиков, дистрибьюторов и поставщиков услуг. Цель — инструменты для корпоративных клиентов, B2B-регистрации, групп и условий обслуживания, оптового ценообразования и заказов. Проект находится в разработке; заявленные направления функциональности реализуются и проверяются поэтапно.
+- [WordPress QuickStart](https://github.com/codematrix-studio/wordpress-quickstart) — стартовый проект для разработки WordPress-сайтов: независимая HTML/SCSS/JavaScript-вёрстка, базовая классическая PHP-тема и минимальная заготовка собственного плагина. Помогает начинать frontend-разработку до установки WordPress, а затем переносить готовую вёрстку в тему и отделять функциональность сайта в плагины.
 
 ## Контакты
 
