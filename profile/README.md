@@ -43,7 +43,6 @@
 - [CodeMatrix ImportXML — глубоко переработанная версия решения для импорта данных в 1С-Битрикс](https://github.com/codematrix-studio/codematrix.importxml)
 - [CodeMatrix Popup — миграция существующего модуля всплывающих окон на D7](https://github.com/codematrix-studio/codematrix.popup)
 - [CodeMatrix Elemmass — глубокая переработка и миграция стороннего модуля на D7, поддержка PHP 8.5](https://github.com/codematrix-studio/codematrix.elemmass)
-- [CodeMatrix Integration Inspector — журналирование и диагностика интеграций (проект заморожен)](https://github.com/codematrix-studio/codematrix.integrationinspector)
 - [CodeMatrix B2B WP Solution](https://github.com/codematrix-studio/codematrix-b2b-wp-solution)
 - [CodeMatrix B2B for WooCommerce](https://github.com/codematrix-studio/codematrix-b2b-wp-woocommerce)
 - [WordPress QuickStart](https://github.com/codematrix-studio/wordpress-quickstart)
